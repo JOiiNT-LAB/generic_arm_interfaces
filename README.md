@@ -1,3 +1,7 @@
+> **This repository has moved.** The package now lives, with its history, in
+> [`generic_arm_controller/generic_arm_interfaces`](https://github.com/JOiiNT-LAB/generic_arm_controller/tree/main/generic_arm_interfaces).
+> This copy is archived and no longer updated.
+
 # generic_arm_interfaces
 
 Robot-agnostic ROS 2 service definitions (gripper command, pose saving), factored out into their own package so they can be shared **without** creating a dependency between the packages that use them.
